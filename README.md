@@ -76,7 +76,7 @@ Ouvert à des opportunités de **stage ou collaboration** sur des projets techni
 | **Harmonie** | JavaFX · PHP · Twig · JS | Plateforme hybride web-desktop pour étudiants |
 | **Harmonie-Network** | GNS3 · Python · Prometheus · Grafana | Infrastructure réseau + monitoring |
 | **GreenShop** | HTML · CSS · JS · PHP | Site de recyclage de vêtements et objets |
-| **MécanoLife** | C++ · Qt · POO | Application desktop de gestion de garages |
+| **MécanoLife** | C++ · Qt | Application desktop de gestion de garages |
 | **Insomnia** | Python · Linux · Photoshop | Jeu vidéo éducatif 2D |
 
 ---
